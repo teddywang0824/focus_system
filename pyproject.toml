@@ -1,0 +1,25 @@
+[project]
+name = "focus-system"
+version = "0.1.0"
+description = "Edge-only dynamic posture calibration and attention monitoring system."
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "mediapipe==0.10.14",
+  "opencv-python>=4.8.0",
+  "numpy>=1.23.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+focus-system = "focus_system.app:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
